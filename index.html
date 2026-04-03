@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEWS</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- NavPar -->
+    <nav id="navpar">
+      <div class="logo">
+        <span class="s1">N</span>
+        <span class="s2">news<span class="s3">dash </span> </span>
+      </div>
+      <ul class="links">
+        <li class="active"><a href="./index.html">Home</a></li>
+        <li><a href="./standings.html">Standings</a></li>
+        <li><a href="./matches.html" class="dot">Live</a></li>
+        <li><a href="./stats.html">stats</a></li>
+      </ul>
+      <i class="fa-solid fa-bars"></i>
+      <ul class="links links2">
+        <li class="active"><a href="./index.html">Home</a></li>
+        <li><a href="./standings.html">Standings</a></li>
+        <li><a href="./matches.html" class="dot">Live</a></li>
+        <li><a href="./stats.html">stats</a></li>
+      </ul>
+    </nav>
+    <!-- ////////////////////////////////////////////////////////// -->
+
+    <!--main section  -->
+    <section class="mainSection">
+      <main class="main">
+        <section class="news-section sports">
+          <h2>
+            Sports
+            <hr />
+          </h2>
+
+          <div class="container">
+            <div class="card cardS1">
+              <img
+                class="sports-img"
+                src="./assets/images/sports.jpg"
+                alt="sports news"
+              />
+              <h3 class="sports-title"></h3>
+              <button class="sports-btn">Read more</button>
+            </div>
+            <div class="card cardS2">
+              <img
+                class="sports-img"
+                src="./assets/images/sports.jpg"
+                alt="sports news"
+              />
+              <h3 class="sports-title"></h3>
+              <button class="sports-btn">Read more</button>
+            </div>
+            <div class="card cardS3">
+              <img
+                class="sports-img"
+                src="./assets/images/sports.jpg"
+                alt="sports news"
+              />
+              <h3 class="sports-title"></h3>
+              <button class="sports-btn">Read more</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="news-section economy">
+          <h2>
+            Economy
+            <hr />
+          </h2>
+
+          <div class="container">
+            <div class="card cardE1">
+              <img
+                class="economy-img"
+                src="/assets/images/economy.jpg"
+                alt="economy news"
+              />
+              <h3 class="economy-title"></h3>
+              <button class="economy-btn">Read more</button>
+            </div>
+
+            <div class="card cardE2">
+              <img
+                class="economy-img"
+                src="./assets/images/economy.jpg"
+                alt="economy news"
+              />
+              <h3 class="economy-title"></h3>
+              <button class="economy-btn">Read more</button>
+            </div>
+
+            <div class="card cardE3">
+              <img
+                class="economy-img"
+                src="./assets/images/economy.jpg"
+                alt="economy news"
+              />
+              <h3 class="economy-title"></h3>
+              <button class="economy-btn">Read more</button>
+            </div>
+          </div>
+        </section>
+      </main>
+      <!-- //////////////////////////////////////////////////////////////////////////////// -->
+      <!--  asidPar -->
+      <aside id="asidePar">
+        <!-- weather -->
+        <div id="weather" class="weather-card">
+          <h3>Weather</h3>
+
+          <div class="weather-content">
+            <div class="weather-left">
+              <div class="iconS">
+                <i class="fa-solid fa-city"></i>
+              </div>
+              <p id="city">Cairo</p>
+            </div>
+
+            <div class="weather-center">
+              <h2 id="temp-degree">20°C</h2>
+            </div>
+
+            <div class="weather-right">
+              <div class="iconL">
+                <i id="weather-icon-right" class="fa-solid fa-cloud"></i>
+              </div>
+
+              <p id="weather-desc">Partly Cloudy</p>
+            </div>
+          </div>
+        </div>
+        <!-- ///////////////////////////////////////////////////////// -->
+        <div id="exchange" class="exchange-card">
+          <h3>Exchange Rates</h3>
+
+          <div class="exchange-content">
+            <div class="currency-box">
+              <div class="currency-info">
+                <img src="./assets/images/usd.jpg" alt="usd-sign" />
+                <p>USD</p>
+              </div>
+              <span id="usd-rate">--</span>
+            </div>
+
+            <div class="currency-box">
+              <div class="currency-info">
+                <img src="./assets/images/sar.jpg" alt="sar-sign" />
+                <p>SAR</p>
+              </div>
+              <span id="sar-rate">--</span>
+            </div>
+          </div>
+        </div>
+        <!-- //////////////////////////////////////////////////////////////// -->
+        <!-- .matches-card -->
+
+        <div id="matches" class="matches-card">
+          <h3>Live Match Results</h3>
+
+          <div id="matches-container" class="matches-content">
+            <div class="match-box">
+              <div class="team">
+                <img
+                  src="https://crests.football-data.org/64.png"
+                  alt="Liverpool"
+                />
+                <p>Liverpool</p>
+              </div>
+
+              <div class="score">2 - 1</div>
+
+              <div class="team">
+                <img
+                  src="https://crests.football-data.org/65.png"
+                  alt="Manchester City"
+                />
+                <p>Man City</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <script src="./assets/JS/main.js"></script>
+    <script src="./assets/JS/weather.js"></script>
+    <script src="./assets/JS/currencyService.js"></script>
+    <script src="./assets/JS/sportsService.js"></script>
+  </body>
+</html>

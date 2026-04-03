@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>standings</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+    <!-- NavPar -->
+    <nav id="navpar">
+      <div class="logo">
+        <span class="s1">N</span>
+        <span class="s2">news<span class="s3">dash </span> </span>
+      </div>
+      <ul class="links">
+        <li class="active"><a href="./index.html">Home</a></li>
+        <li><a href="./standings.html">Standings</a></li>
+        <li><a href="./matches.html" class="dot">Live</a></li>
+        <li><a href="./stats.html">stats</a></li>
+      </ul>
+      <i class="fa-solid fa-bars"></i>
+      <ul class="links links2">
+        <li class="active"><a href="./index.html">Home</a></li>
+        <li><a href="./standings.html">Standings</a></li>
+        <li><a href="./matches.html" class="dot">Live</a></li>
+        <li><a href="./stats.html">stats</a></li>
+      </ul>
+    </nav>
+    <!-- //////////////////////////////////////////////////////////// -->
+     <!-- ///// standings -->
+    <section class="standings-page">
+  <header class="standings-header">
+    <h1>League Standings</h1>
+  </header>
+
+  <div class="table-wrapper">
+    <table class="standings-table">
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>Logo</th>
+          <th>Team</th>
+          <th>Played</th>
+          <th>Wins</th>
+          <th>Draws</th>
+          <th>Losses</th>
+          <th>GF</th>
+          <th>GA</th>
+          <th>GD</th>
+          <th>Points</th>
+        </tr>
+      </thead>
+      <tbody id="standingsBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<script src="./assets/JS/standings.js"></script>
+</body>
+</html>

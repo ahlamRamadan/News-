@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>matches</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <nav id="navpar">
+      <div class="logo">
+        <span class="s1">N</span>
+        <span class="s2">news<span class="s3">dash </span> </span>
+      </div>
+      <ul class="links">
+        <li class="active"><a href="./index.html">Home</a></li>
+        <li><a href="./standings.html">Standings</a></li>
+        <li><a href="./matches.html" class="dot">Live</a></li>
+        <li><a href="./stats.html">stats</a></li>
+      </ul>
+      <i class="fa-solid fa-bars"></i>
+      <ul class="links links2">
+        <li class="active"><a href="./index.html">Home</a></li>
+        <li><a href="./standings.html">Standings</a></li>
+        <li><a href="./matches.html" class="dot">Live</a></li>
+        <li><a href="./stats.html">stats</a></li>
+      </ul>
+    </nav>
+    <!--///////////////////////////////////////////////// -->
+    <section class="matchesL">
+      <header class="matches-header">
+        <h1>League Matches</h1>
+      </header>
+
+      <section class="filters">
+        <input type="text" id="teamSearch" placeholder="Search by team name" />
+        <input type="date" id="matchDate" />
+        <button id="filterBtn">Filter</button>
+      </section>
+
+      <section class="matches-container" id="matchesContainer"></section>
+    </section>
+
+
+    <script src="./assets/JS/matches.js"></script>
+  </body>
+</html>
